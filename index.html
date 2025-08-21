@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>掃你阿罵的家</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <div id="start-screen" class="screen active">
+            <img id="logo" src="assets/cghlogo.png" alt="遊戲 Logo">
+            <div class="tip">點擊 LOGO 開始遊戲</div>
+        </div>
+
+        <div id="game-screen" class="screen">
+            <div id="game-info">
+                <div id="timer">時間: <span>60</span></div>
+                <div id="progress-bar-container">
+                    <div id="progress-bar-fill"></div>
+                </div>
+                <div id="percentage">清潔率: <span>0</span>%</div>
+            </div>
+            
+            <div id="canvas-container">
+                <canvas id="game-canvas"></canvas>
+            </div>
+        </div>
+
+        <div id="result-screen" class="screen">
+            <h2>遊戲結束！</h2>
+            <p id="result-message"></p>
+            <p>清潔率: <span id="final-percentage"></span>%</p>
+            <p>最佳時間: <span id="final-time"></span>秒</p>
+            <p>星級: <span id="final-stars"></span></p>
+            <button id="restart-button">重新開始</button>
+        </div>
+    </div>
+
+    <audio id="wipe-sound" src="assets/wipe.mp3" loop></audio>
+    <audio id="roach-sound" src="assets/roach.mp3"></audio>
+
+    <script src="script.js"></script>
+    <div id="bug-layer"></div>
+</body>
+</html>
