@@ -219,7 +219,7 @@ function endGame(isWin, finalTime) {
     document.getElementById('final-time').textContent = finalTime;
     document.getElementById('final-stars').textContent = calculateStars(finalPercentage);
     
-    document.getElementById('result-message').textContent = isWin ? '恭喜你！房間清潔溜溜！' : '阿罵在你背後  她非常火！';
+    document.getElementById('result-message').textContent = isWin ? '掃得太棒了！ 阿罵把房子過戶給你' : '阿罵在你背後  她非常火！';
     
     canvasContainer.classList.remove('visible');
 }
